@@ -1,15 +1,12 @@
 ## Steps
-#### 1. Start the documentation
-1. Create a new Github repository
-2. Clone the wiki
 
-#### 2. **Problem Statement**
-   The problem statement will inform subsequent functionalities and pivots.
+#### 1. Problem Statement
+The problem statement will inform subsequent functionalities and pivots.
 
-3. **List Functionalities**
-   Functionalities will inform PoCs and userflows. There are two types:
-   - Experimental
-   - Familiar
+#### 2. List Functionalities
+Functionalities will inform PoCs and userflows. There are two types:
+- Experimental
+- Familiar
 
 4. **PoCs**
 
