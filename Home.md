@@ -1,6 +1,6 @@
 # Welcome to the mealz wiki!
 
 ## Table of Contents
-- [[Steps of Development]]
+- [[ProductFlow]]
 - Purpose
 - Figma

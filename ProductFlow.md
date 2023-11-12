@@ -1,22 +1,19 @@
-## Steps
-
 #### 1. Problem Statement
 The problem statement will inform subsequent functionalities and pivots.
 
 #### 2. List Functionalities
-Functionalities will inform PoCs and userflows. There are two types:
+Functionalities will inform PoCs and taskflows. There are two types:
 - Experimental
 - Familiar
 
 #### 3. PoCs
+Complete one or more PoC for every experimental functionality. This helps 1) prove the viability of the larger product and 2) helps to pivot early.
 
-   Complete one or more PoC for every experimental functionality. This helps 1) prove the viability of the larger product and 2) helps to pivot early.
+I have found myself wanting to skip this step until I put out a taskflow.
 
-
-4. Choose a Name
-
+#### 4. Choose a Name
    Choose a name to:
-   - Create Draw.io, Figma, and Flutter projects
+   - Create Github, Figma, and Flutter projects
    - Describe the product to others
 
 
