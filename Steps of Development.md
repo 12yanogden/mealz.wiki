@@ -1,8 +1,9 @@
-# Steps
-1. Start the documentation
+## Steps
+#### 1. Start the documentation
+1. Create a new Github repository
+2. Clone the wiki
 
-
-2. **Problem Statement**
+#### 2. **Problem Statement**
    The problem statement will inform subsequent functionalities and pivots.
 
 3. **List Functionalities**
