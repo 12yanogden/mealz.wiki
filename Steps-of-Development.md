@@ -1,8 +1,4 @@
-# todo
-
-How to create a project.
-
-## Steps
+# Steps
 1. **Problem Statement**
 
    The problem statement will inform subsequent functionalities and pivots.
