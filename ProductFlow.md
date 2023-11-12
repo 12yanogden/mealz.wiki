@@ -20,40 +20,42 @@ Choose a name to:
 1. Create a repo
 2. `flutter create [app_name]`
 3. Upload to repo
-4. 
+4. Clone Github wiki to app_name/docs/
+5. Add docs/ to app_name/.gitignore
+6. Open in Obsidian
+7. Setup Obsidian Git plugin
+8. Put your problem statement and functionalities in documentation
 
 #### 5. Create tickets
-
-   Look ahead and create tickets for what needs to be done. Pace yourself and replan often.
+Look ahead and create tickets for what needs to be done. Pace yourself and replan often.
 
 #### 6. Taskflows
-
-   Use draw.io to diagram the steps required to complete each functionality. These taskflows will:
-   - Inform subsequent designs
-   - Inform user tests
+Use draw.io to diagram the steps required to complete each functionality. These taskflows will:
+- Inform subsequent designs
+- Inform user tests
 
 #### 7. Paper Prototype
 
-   For experimental functionalities, build and test a paper prototype to inform the resulting designs.
+For experimental functionalities, build and test a paper prototype to inform the resulting designs.
 
 #### 8. Create a Theme
 
-   To choose a color pallete, I used [material design pallete](https://www.materialpalette.com/blue/amber), although [this tool](https://m2.material.io/design/color/the-color-system.html#tools-for-picking-colors) is recommended.
+To choose a color pallete, I used [material design pallete](https://www.materialpalette.com/blue/amber), although [this tool](https://m2.material.io/design/color/the-color-system.html#tools-for-picking-colors) is recommended.
 
-   Colors:
-   - Primary: What I like
-   - Secondary: An alternative to primary
-   - Tertiary: An accent color to spice things up
+Colors:
+- Primary: What I like
+- Secondary: An alternative to primary
+- Tertiary: An accent color to spice things up
 
-   I then used the Material Theme Builder in Figma to generate a theme.
+I then used the Material Theme Builder in Figma to generate a theme.
 
 #### 9. Build a Prototype
 
-   Create a Figma with at least two pages: 1) Components and 2) Prototype.
+Create a Figma with at least two pages: 1) Components and 2) Prototype.
 
-   Follow the previous taskflows to assemble a prototype. Use components from a design kit; I used Material 3. Use the theme to customize those compoenents for the app.
+Follow the previous taskflows to assemble a prototype. Use components from a design kit; I used Material 3. Use the theme to customize those compoenents for the app.
 
-   Use Material design icons since those are most readily available in Flutter.
+Use Material design icons since those are most readily available in Flutter.
 
 #### 10. Test the Prototype
 
