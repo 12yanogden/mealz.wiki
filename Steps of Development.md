@@ -1,23 +1,16 @@
 # Steps
-1. **Start the documentation
-
+1. Start the documentation
 
 
 2. **Problem Statement**
-
    The problem statement will inform subsequent functionalities and pivots.
 
-<br>
-
-2. **List Functionalities**
-
+3. **List Functionalities**
    Functionalities will inform PoCs and userflows. There are two types:
    - Experimental
    - Familiar
 
-<br>
-
-3. **PoCs**
+4. **PoCs**
 
    Complete one or more PoC for every experimental functionality. This helps 1) prove the viability of the larger product and 2) helps to pivot early.
 
