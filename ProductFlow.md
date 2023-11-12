@@ -9,32 +9,34 @@ Functionalities will inform PoCs and taskflows. There are two types:
 #### 3. PoCs
 Complete one or more PoC for every experimental functionality. This helps 1) prove the viability of the larger product and 2) helps to pivot early.
 
-I have found myself wanting to skip this step until I put out a taskflow.
+I have found myself wanting to skip this step until I put out a taskflow. I guess it just depends how soon I want to know if the product will work out.
 
 #### 4. Choose a Name
-   Choose a name to:
-   - Create Github, Figma, and Flutter projects
-   - Describe the product to others
+Choose a name to:
+- Create Github, Figma, and Flutter projects
+- Describe the product to others
 
+#### 5. Create a repo
+1. Create a repo
+2. `flutter create [app_name]`
+3. Upload to repo
+4. 
 
-5. Create tickets
+#### 5. Create tickets
 
    Look ahead and create tickets for what needs to be done. Pace yourself and replan often.
 
-
-6. Taskflows
+#### 6. Taskflows
 
    Use draw.io to diagram the steps required to complete each functionality. These taskflows will:
    - Inform subsequent designs
    - Inform user tests
 
-
-7. Paper Prototype
+#### 7. Paper Prototype
 
    For experimental functionalities, build and test a paper prototype to inform the resulting designs.
 
-
-8. Create a Theme
+#### 8. Create a Theme
 
    To choose a color pallete, I used [material design pallete](https://www.materialpalette.com/blue/amber), although [this tool](https://m2.material.io/design/color/the-color-system.html#tools-for-picking-colors) is recommended.
 
@@ -45,8 +47,7 @@ I have found myself wanting to skip this step until I put out a taskflow.
 
    I then used the Material Theme Builder in Figma to generate a theme.
 
-
-9. Build a Prototype
+#### 9. Build a Prototype
 
    Create a Figma with at least two pages: 1) Components and 2) Prototype.
 
@@ -54,8 +55,7 @@ I have found myself wanting to skip this step until I put out a taskflow.
 
    Use Material design icons since those are most readily available in Flutter.
 
-
-10. Test the Prototype
+#### 10. Test the Prototype
 
    Create a testing script. Each taskflow should turn into a task. Measure these criteria:
    - Product effectiveness
@@ -70,26 +70,21 @@ I have found myself wanting to skip this step until I put out a taskflow.
 
      How the product makes the user feel. Is it clunky, busy, confusing, or obnoxious?
 
-
-11. Data Design
+#### 11. Data Design
 
     Use draw.io to create UMLs that show how the data is stored in the DB, how it is accessed, and how dependency inversion is preserved.
 
-
-12. Build the Tests
+#### 12. Build the Tests
 
     Build tests for each frontend widget and backend microservice. Building tests first will reveal how well the app has been thought out.
 
-
-13. Build the App
+#### 13. Build the App
 
     Turn the UI and data designs into a reality one feature at a time. Build to the tests, causing them to pass one at a time. 
 
-
-14.  Test the App
+#### 14.  Test the App
 
      Test the first working prototype with end-users. Iterate according to findings. Each bugfix should result in a ticket, a fix, and a test.
 
-
-15. Deploy the App
+#### 15. Deploy the App
     It's at this point that the app might need hosting, BaaS, a business model, etc. Good luck!

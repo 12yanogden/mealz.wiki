@@ -1,6 +1,6 @@
 {
-  "findText": "\\n<br>",
-  "replaceText": "",
+  "findText": "\\n\\n\\n",
+  "replaceText": "\n\n#### ",
   "useRegEx": true,
   "selOnly": false,
   "caseInsensitive": false,
