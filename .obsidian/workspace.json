@@ -31,7 +31,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -99,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ProductFlow.md",
+                "file": "Purpose.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +117,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ProductFlow.md",
+                "file": "Purpose.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -139,7 +140,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "ProductFlow.md"
+                "file": "Purpose.md"
               }
             }
           }
@@ -159,10 +160,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "469d9295162bd4aa",
+  "active": "dc1672bcd1147c96",
   "lastOpenFiles": [
-    "Purpose.md",
     "ProductFlow.md",
+    "Purpose.md",
     "Home.md"
   ]
 }
