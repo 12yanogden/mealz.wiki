@@ -26,9 +26,6 @@ Choose a name to:
 7. Setup Obsidian Git plugin
 8. Put your problem statement and functionalities in documentation
 
-#### 5. Create tickets
-Look ahead and create tickets for what needs to be done. Pace yourself and replan often.
-
 #### 6. Taskflows
 Use draw.io to diagram the steps required to complete each functionality. These taskflows will:
 - Inform subsequent designs
@@ -37,6 +34,9 @@ Use draw.io to diagram the steps required to complete each functionality. These 
 #### 7. Paper Prototype
 
 For experimental functionalities, build and test a paper prototype to inform the resulting designs.
+
+#### 5. Create tickets
+Look ahead and create tickets for what needs to be done. Pace yourself and replan often.
 
 #### 8. Create a Theme
 
