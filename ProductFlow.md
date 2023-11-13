@@ -64,34 +64,28 @@ Use Material design icons since those are most readily available in Flutter.
 
 #### 10. Test the Prototype
 
-   Create a testing script. Each taskflow should turn into a task. Measure these criteria:
+   Create a testing script. For tasks, look at the leaf nodes of the taskflows. Measure these criteria:
    - Product effectiveness
-     
-     The degree to which the product addresses the user's problems. Is it actuallly what they're looking for?
+	The degree to which the product addresses the user's problems. Is it actually what they're looking for?
 
    - Ease of navigation
-
-     How easy it is for the user to navigate the interface. Can they find what they need?
+	How easy it is for the user to navigate the interface. Can they find what they need?
 
    - Product feel
-
-     How the product makes the user feel. Is it clunky, busy, confusing, or obnoxious?
+	How the product makes the user feel. Is it clunky, busy, confusing, or obnoxious?
 
 #### 11. Data Design
+Use draw.io to create UMLs that show how the data is stored in the DB, how it is accessed, and how dependency inversion is preserved.
 
-    Use draw.io to create UMLs that show how the data is stored in the DB, how it is accessed, and how dependency inversion is preserved.
-
+### Phase III: Build
 #### 12. Build the Tests
-
-    Build tests for each frontend widget and backend microservice. Building tests first will reveal how well the app has been thought out.
+Build tests for each frontend widget and backend microservice. Building tests first will reveal how well the app has been thought out.
 
 #### 13. Build the App
-
-    Turn the UI and data designs into a reality one feature at a time. Build to the tests, causing them to pass one at a time. 
+Turn the UI and data designs into a reality one feature at a time. Build to the tests, causing them to pass one at a time. 
 
 #### 14.  Test the App
-
-     Test the first working prototype with end-users. Iterate according to findings. Each bugfix should result in a ticket, a fix, and a test.
+Test the first working prototype with end-users. Iterate according to findings. Each bugfix should result in a ticket, a fix, and a test.
 
 #### 15. Deploy the App
-    It's at this point that the app might need hosting, BaaS, a business model, etc. Good luck!
+It's at this point that the app might need hosting, BaaS, a business model, etc. Good luck!

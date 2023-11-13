@@ -2,5 +2,5 @@
 
 ## Table of Contents
 - [[ProductFlow]]
-- Purpose
+- [[Purpose]]
 - Figma
