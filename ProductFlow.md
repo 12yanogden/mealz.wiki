@@ -1,3 +1,7 @@
+### Phase I: Feasibility
+	In software, the results of a feasability study are always 'yes'.
+		-Bruce Webster
+
 #### 1. Problem Statement
 The problem statement will inform subsequent functionalities and pivots.
 
@@ -11,12 +15,13 @@ Complete one or more PoC for every experimental functionality. This helps 1) pro
 
 I have found myself wanting to skip this step until I put out a taskflow. I guess it just depends how soon I want to know if the product will work out.
 
+### Phase II: Planning
 #### 4. Choose a Name
 Choose a name to:
 - Create Github, Figma, and Flutter projects
 - Describe the product to others
 
-#### 5. Create a repo
+#### 5. Create a repo and documentation
 1. Create a repo
 2. `flutter create [app_name]`
 3. Upload to repo
@@ -26,14 +31,15 @@ Choose a name to:
 7. Setup Obsidian Git plugin
 8. Put your problem statement and functionalities in documentation
 
+#### 7. Paper Prototype
+Although I'm allergic to paper, creating some initial concept drawings and running them by the end-user can turn a fever-dream product into something buildable.
+
 #### 6. Taskflows
 Use draw.io to diagram the steps required to complete each functionality. These taskflows will:
 - Inform subsequent designs
 - Inform user tests
 
-#### 7. Paper Prototype
 
-For experimental functionalities, build and test a paper prototype to inform the resulting designs.
 
 #### 5. Create tickets
 Look ahead and create tickets for what needs to be done. Pace yourself and replan often.
