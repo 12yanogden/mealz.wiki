@@ -39,13 +39,13 @@ At this point in the ProductFlow, the product is too amorphic to be encapsulated
 Although I'm allergic to paper, creating some initial concept drawings and running them by the end-user can turn a fever-dream product into something buildable.
 
 #### 7. Taskflows
-Use my custom Taskflows in Figma to diagram the steps required to complete each functionality. These taskflows will:
+Create a Figma! Use my custom Taskflows design to diagram the steps required to complete each functionality. These taskflows will:
 - Inform subsequent designs
 - Inform user tests
 
 #### 8. Create a Theme
 
-To choose a color pallete, I used [material design pallete](https://www.materialpalette.com/blue/amber), although [this tool](https://m2.material.io/design/color/the-color-system.html#tools-for-picking-colors) is recommended.
+To choose a color palette, I've used [material design pallete](https://www.materialpalette.com/blue/amber), although [this tool](https://m2.material.io/design/color/the-color-system.html#tools-for-picking-colors) is recommended.
 
 Colors:
 - Primary: What I like
@@ -56,9 +56,9 @@ I then used the Material Theme Builder in Figma to generate a theme.
 
 #### 9. Build a Prototype
 
-Create a Figma with at least two pages: 1) Components and 2) Prototype.
+Add Components and Prototype pages to your Figma!
 
-Follow the previous taskflows to assemble a prototype. Use components from a design kit; I used Material 3. Use the theme to customize those compoenents for the app.
+Follow the previous taskflows to assemble a prototype. Use components from a design kit; keep in mind that Flutter uses Material 3 by default. Use the theme to customize those components for the app.
 
 Use Material design icons since those are most readily available in Flutter.
 
