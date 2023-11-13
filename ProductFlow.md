@@ -31,18 +31,17 @@ Choose a name to:
 7. Setup Obsidian Git plugin
 8. Put your problem statement and functionalities in documentation
 
-#### 7. Paper Prototype
+```
+NOTE on creating tickets:
+At this point in the ProductFlow, the product is too amorphic to be encapsulated and divided into bite-sized tickets. Any tickets made would be too vague and broad to be useful.
+```
+#### 6. Paper Prototype
 Although I'm allergic to paper, creating some initial concept drawings and running them by the end-user can turn a fever-dream product into something buildable.
 
-#### 6. Taskflows
-Use draw.io to diagram the steps required to complete each functionality. These taskflows will:
+#### 7. Taskflows
+Use my custom Taskflows in Figma to diagram the steps required to complete each functionality. These taskflows will:
 - Inform subsequent designs
 - Inform user tests
-
-
-
-#### 5. Create tickets
-Look ahead and create tickets for what needs to be done. Pace yourself and replan often.
 
 #### 8. Create a Theme
 
