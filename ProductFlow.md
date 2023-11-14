@@ -43,7 +43,10 @@ Create a Figma! Use my custom Taskflows design to diagram the steps required to 
 - Inform subsequent designs
 - Inform user tests
 
-#### 8. Create a Theme
+#### 8. Create a Logo
+Use [Looka](https://looka.com/dashboard) to get started on a logo!
+
+#### 9. Create a Theme
 
 To choose a color palette, I've used [material design pallete](https://www.materialpalette.com/blue/amber), although [this tool](https://m2.material.io/design/color/the-color-system.html#tools-for-picking-colors) is recommended.
 
@@ -54,7 +57,7 @@ Colors:
 
 I then used the Material Theme Builder in Figma to generate a theme.
 
-#### 9. Build a Prototype
+#### 10. Build a Prototype
 
 Add Components and Prototype pages to your Figma!
 
@@ -62,7 +65,7 @@ Follow the previous taskflows to assemble a prototype. Use components from a des
 
 Use Material design icons since those are most readily available in Flutter.
 
-#### 10. Test the Prototype
+#### 11. Test the Prototype
 
    Create a testing script. For tasks, look at the leaf nodes of the taskflows. Measure these criteria:
    - Product effectiveness
@@ -74,7 +77,7 @@ Use Material design icons since those are most readily available in Flutter.
    - Product feel
 	How the product makes the user feel. Is it clunky, busy, confusing, or obnoxious?
 
-#### 11. Data Design
+#### 12. Data Design
 Use draw.io to create UMLs that show how the data is stored in the DB, how it is accessed, and how dependency inversion is preserved.
 
 ### Phase III: Build
