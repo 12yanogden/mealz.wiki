@@ -77,7 +77,7 @@ Use Material design icons since those are most readily available in Flutter.
    - Product feel
 	How the product makes the user feel. Is it clunky, busy, confusing, or obnoxious?
 
-#### 12. Data Design
+#### 12`. Data Design
 Use draw.io to create UMLs that show how the data is stored in the DB, how it is accessed, and how dependency inversion is preserved.
 
 ### Phase III: Build
