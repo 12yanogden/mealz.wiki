@@ -44,7 +44,9 @@ Create a Figma! Use my custom Taskflows design to diagram the steps required to 
 - Inform user tests
 
 #### 8. Create a Logo
-Use [Looka](https://looka.com/dashboard) to get started on a logo!
+1. Use [Looka](https://looka.com/dashboard) to get started on a logo!
+2. Convert the logo to svg
+3. 
 
 #### 9. Create a Theme
 
@@ -77,7 +79,7 @@ Use Material design icons since those are most readily available in Flutter.
    - Product feel
 	How the product makes the user feel. Is it clunky, busy, confusing, or obnoxious?
 
-#### 12`. Data Design
+#### 12. Data Design
 Use draw.io to create UMLs that show how the data is stored in the DB, how it is accessed, and how dependency inversion is preserved.
 
 ### Phase III: Build
