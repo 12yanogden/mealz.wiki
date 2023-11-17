@@ -43,15 +43,7 @@ Create a Figma! Use my custom Taskflows design to diagram the steps required to 
 - Inform subsequent designs
 - Inform user tests
 
-#### 8. Create a Logo
-1. Use [Looka](https://looka.com/dashboard) to get started on a logo!
-2. Convert the logo to svg
-3. Build a logo suite along these dimensions:
-	- At least two sizes, full and icon. More if necessary.
-	- Colored and non-colored
-	- 
-
-#### 9. Create a Theme
+#### 8. Create a Theme
 
 To choose a color palette, I've used [material design pallete](https://www.materialpalette.com/blue/amber), although [this tool](https://m2.material.io/design/color/the-color-system.html#tools-for-picking-colors) is recommended.
 
@@ -61,6 +53,15 @@ Colors:
 - Tertiary: An accent color to spice things up
 
 I then used the Material Theme Builder in Figma to generate a theme.
+
+#### 9. Create a Logo
+1. Use [Looka](https://looka.com/dashboard) to get started on a logo!
+2. Convert the logo to svg
+3. Build a logo suite along these dimensions:
+	- At least two sizes, full and icon. More if necessary.
+	- Colored and non-colored
+	- Light and dark
+	In total, that should produce at least 8 logos. Adding a third size would make 12.
 
 #### 10. Build a Prototype
 
