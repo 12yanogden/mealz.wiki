@@ -46,7 +46,10 @@ Create a Figma! Use my custom Taskflows design to diagram the steps required to 
 #### 8. Create a Logo
 1. Use [Looka](https://looka.com/dashboard) to get started on a logo!
 2. Convert the logo to svg
-3. 
+3. Build a logo suite along these dimensions:
+	- At least two sizes, full and icon. More if necessary.
+	- Colored and non-colored
+	- 
 
 #### 9. Create a Theme
 
