@@ -20,16 +20,6 @@
             }
           },
           {
-            "id": "f491a387bde16589",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.4.16"
-              }
-            }
-          },
-          {
             "id": "dc1672bcd1147c96",
             "type": "leaf",
             "state": {
@@ -41,8 +31,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -170,7 +159,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "f491a387bde16589",
+  "active": "469d9295162bd4aa",
   "lastOpenFiles": [
     "Purpose.md",
     "ProductFlow.md",
